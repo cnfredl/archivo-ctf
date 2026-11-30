@@ -1,0 +1,12 @@
+{
+  "titulo": "Archivo CTF",
+  "alias": "Fredy Noel Antunez Jimenez",
+  "presentacion": "Analizo sistemas, documento hallazgos y propongo mejoras de seguridad. Aquí comparto mi trabajo práctico en ciberseguridad.",
+  "destacadas": ["forest", "timelapse", "devhub"],
+  "perfiles": {
+    "linkedin": "",
+    "github": "",
+    "htb": "",
+    "echoctf": ""
+  }
+}
